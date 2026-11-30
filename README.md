@@ -41,6 +41,7 @@ Test automation improves software quality, accelerates development cycles, and e
 - [Playwright](https://playwright.dev/) – Node.js library to automate Chromium, Firefox, and WebKit.
 - [TestCafe](https://testcafe.io/) – Node.js-based end-to-end testing tool.
 - [Thunders](https://www.thunders.ai/) – AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions.
+- [Hercules](https://github.com/test-zeus-ai/testzeus-hercules) – Open-source AI testing agent that runs plain-English tests in a real browser and exports passing runs as Playwright code.
 
 ## Mobile Automation
 
