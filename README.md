@@ -30,83 +30,84 @@ Test automation improves software quality, accelerates development cycles, and e
 
 ## General Resources
 
-- [Test Automation University](https://testautomationu.applitools.com/) – Free courses and tutorials for all levels of automation.
-- [Ministry of Testing](https://www.ministryoftesting.com/) – Knowledge hub for QA and automation professionals.
-- [Software Testing Help](https://www.softwaretestinghelp.com/) – Reviews and tutorials for automation tools.
+- [Test Automation University](https://testautomationu.applitools.com/) — Free courses and tutorials for all levels of automation.
+- [Ministry of Testing](https://www.ministryoftesting.com/) — Knowledge hub for QA and automation professionals.
+- [Software Testing Help](https://www.softwaretestinghelp.com/) — Reviews and tutorials for automation tools.
 
 ## Web Automation
 
-- [Selenium](https://www.selenium.dev/) – Industry-standard framework for browser automation.
-- [Cypress](https://www.cypress.io/) – Fast, reliable testing for anything that runs in the browser.
-- [Playwright](https://playwright.dev/) – Node.js library to automate Chromium, Firefox, and WebKit.
-- [TestCafe](https://testcafe.io/) – Node.js-based end-to-end testing tool.
-- [Thunders](https://www.thunders.ai/) – AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions.
+- [Selenium](https://www.selenium.dev/) — Industry-standard framework for browser automation.
+- [Cypress](https://www.cypress.io/) — Fast, reliable testing for anything that runs in the browser.
+- [Playwright](https://playwright.dev/) — Node.js library to automate Chromium, Firefox, and WebKit.
+- [TestCafe](https://testcafe.io/) — Node.js-based end-to-end testing tool.
+- [Thunders](https://www.thunders.ai/) — AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions.
 
 ## Mobile Automation
 
-- [Appium](https://appium.io/) – Cross-platform mobile automation framework.
-- [Espresso](https://developer.android.com/training/testing/espresso) – Native Android UI testing framework.
-- [XCUITest](https://developer.apple.com/documentation/xctest) – Native iOS UI testing framework.
+- [Appium](https://appium.io/) — Cross-platform mobile automation framework.
+- [Espresso](https://developer.android.com/training/testing/espresso) — Native Android UI testing framework.
+- [XCUITest](https://developer.apple.com/documentation/xctest) — Native iOS UI testing framework.
 
 ## API Testing
 
-- [Postman](https://www.postman.com/) – API platform for testing, development, and collaboration.
-- [REST Assured](https://rest-assured.io/) – Java DSL for testing REST APIs.
-- [Karate](https://github.com/karatelabs/karate) – BDD testing for API and UI.
-- [Hoppscotch](https://hoppscotch.io/) – Lightweight API testing tool.
+- [Postman](https://www.postman.com/) — API platform for testing, development, and collaboration.
+- [REST Assured](https://rest-assured.io/) — Java DSL for testing REST APIs.
+- [Karate](https://github.com/karatelabs/karate) — BDD testing for API and UI.
+- [Hoppscotch](https://hoppscotch.io/) — Lightweight API testing tool.
 
 ## Performance Testing
 
-- [JMeter](https://jmeter.apache.org/) – Apache performance and load testing tool.
-- [k6](https://k6.io/) – Developer-centric performance testing.
-- [Gatling](https://gatling.io/) – Load testing tool built for DevOps and CI/CD.
+- [JMeter](https://jmeter.apache.org/) — Apache performance and load testing tool.
+- [k6](https://k6.io/) — Developer-centric performance testing.
+- [Gatling](https://gatling.io/) — Load testing tool built for DevOps and CI/CD.
 
 ## Unit Testing Frameworks
 
-- [JUnit](https://junit.org/) – Java testing framework.
-- [NUnit](https://nunit.org/) – .NET unit testing framework.
-- [pytest](https://docs.pytest.org/) – Python testing framework.
-- [Mocha](https://mochajs.org/) – JavaScript test framework running on Node.js.
-- [Jest](https://jestjs.io/) – Delightful JavaScript testing framework by Facebook.
+- [JUnit](https://junit.org/) — Java testing framework.
+- [NUnit](https://nunit.org/) — .NET unit testing framework.
+- [pytest](https://docs.pytest.org/) — Python testing framework.
+- [Mocha](https://mochajs.org/) — JavaScript test framework running on Node.js.
+- [Jest](https://jestjs.io/) — Delightful JavaScript testing framework by Facebook.
 
 ## BDD Tools
 
-- [Cucumber](https://cucumber.io/) – BDD for many languages using Gherkin syntax.
-- [SpecFlow](https://specflow.org/) – BDD tool for .NET.
-- [Behave](https://behave.readthedocs.io/en/stable/) – BDD in Python.
-- [Gauge](https://gauge.org/) – Lightweight cross-platform BDD testing.
+- [Cucumber](https://cucumber.io/) — BDD for many languages using Gherkin syntax.
+- [SpecFlow](https://specflow.org/) — BDD tool for .NET.
+- [Behave](https://behave.readthedocs.io/en/stable/) — BDD in Python.
+- [Gauge](https://gauge.org/) — Lightweight cross-platform BDD testing.
 
 ## CI/CD Integration
 
-- [GitHub Actions](https://github.com/features/actions) – CI/CD automation with GitHub.
-- [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – Built-in CI/CD for GitLab projects.
-- [CircleCI](https://circleci.com/) – Continuous integration and delivery platform.
-- [Jenkins](https://www.jenkins.io/) – Extendable open-source automation server.
+- [GitHub Actions](https://github.com/features/actions) — CI/CD automation with GitHub.
+- [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) — Built-in CI/CD for GitLab projects.
+- [CircleCI](https://circleci.com/) — Continuous integration and delivery platform.
+- [Jenkins](https://www.jenkins.io/) — Extendable open-source automation server.
 
 ## Visual Testing
 
-- [Percy](https://percy.io/) – Visual testing and review platform.
-- [Applitools](https://applitools.com/) – AI-powered visual test automation.
-- [Loki](https://loki.js.org/) – Visual regression testing for Storybook.
+- [Percy](https://percy.io/) — Visual testing and review platform.
+- [Applitools](https://applitools.com/) — AI-powered visual test automation.
+- [Loki](https://loki.js.org/) — Visual regression testing for Storybook.
+- [Delta-QA Vision](https://github.com/delta-qa-com/delta-qa-vision) — Open-source SDKs (Apache-2.0) that send pages from end-to-end tests to the Delta-QA service for visual regression checks; requires a Delta-QA account (free plan available).
 
 ## Test Reporting
 
-- [Allure Report](https://docs.qameta.io/allure/) – Flexible and elegant test reporting tool.
-- [ExtentReports](https://extentreports.com/) – Customizable HTML test reports for multiple languages.
-- [Mochawesome](https://github.com/adamgruber/mochawesome) – Beautiful Mocha test report generator.
+- [Allure Report](https://docs.qameta.io/allure/) — Flexible and elegant test reporting tool.
+- [ExtentReports](https://extentreports.com/) — Customizable HTML test reports for multiple languages.
+- [Mochawesome](https://github.com/adamgruber/mochawesome) — Beautiful Mocha test report generator.
 
 ## Learning Resources
 
-- [Automation Testing Tutorials by Guru99](https://www.guru99.com/automation-testing.html)
-- [Test Automation Learning Path (TAU)](https://testautomationu.applitools.com/)
-- [Awesome Testing](https://github.com/TheJambo/awesome-testing) – Curated resources on software testing.
-- [GoodDeal](https://delta-qa.com/playground/) – Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
+- [Automation Testing Tutorials by Guru99](https://www.guru99.com/automation-testing.html) — Beginner to advanced test automation tutorials.
+- [Test Automation Learning Path (TAU)](https://testautomationu.applitools.com/) — Free online courses on test automation.
+- [Awesome Testing](https://github.com/TheJambo/awesome-testing) — Curated resources on software testing.
+- [GoodDeal](https://delta-qa.com/playground/) — Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
 
 ## Communities
 
-- [r/QualityAssurance](https://www.reddit.com/r/QualityAssurance/) – Reddit community for QA and automation.
-- [Ministry of Testing – Club](https://club.ministryoftesting.com/) – Forums and discussions on all things testing.
-- [Stack Overflow – Test Automation](https://stackoverflow.com/questions/tagged/test-automation) – Q&A tagged with test automation.
+- [r/QualityAssurance](https://www.reddit.com/r/QualityAssurance/) — Reddit community for QA and automation.
+- [Ministry of Testing – Club](https://club.ministryoftesting.com/) — Forums and discussions on all things testing.
+- [Stack Overflow – Test Automation](https://stackoverflow.com/questions/tagged/test-automation) — Q&A tagged with test automation.
 
 ## Related Awesome Lists
 
