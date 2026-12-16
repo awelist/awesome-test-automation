@@ -54,6 +54,7 @@ Test automation improves software quality, accelerates development cycles, and e
 - [REST Assured](https://rest-assured.io/) – Java DSL for testing REST APIs.
 - [Karate](https://github.com/karatelabs/karate) – BDD testing for API and UI.
 - [Hoppscotch](https://hoppscotch.io/) – Lightweight API testing tool.
+- [Keploy](https://keploy.io/) – Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks.
 
 ## Performance Testing
 
