@@ -97,6 +97,7 @@ Test automation improves software quality, accelerates development cycles, and e
 
 ## Learning Resources
 
+- [AgentSource Release Target Exercise](https://github.com/whwebeb65-del/agentsource-examples/blob/main/acceptance/target/README.md#check-the-expected-release-target) – Use Node.js exit codes to catch a test report for the wrong release candidate in a synthetic CI exercise.
 - [Automation Testing Tutorials by Guru99](https://www.guru99.com/automation-testing.html)
 - [Test Automation Learning Path (TAU)](https://testautomationu.applitools.com/)
 - [Awesome Testing](https://github.com/TheJambo/awesome-testing) – Curated resources on software testing.
