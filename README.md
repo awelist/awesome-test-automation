@@ -92,6 +92,7 @@ Test automation improves software quality, accelerates development cycles, and e
 ## Test Reporting
 
 - [Allure Report](https://docs.qameta.io/allure/) – Flexible and elegant test reporting tool.
+- [CoverWhy](https://github.com/shoubhitroy-create/coverwhy) – Local CLI for comparing two compatible JUnit XML reports to identify changed test outcomes, missing tests and observed timing differences.
 - [ExtentReports](https://extentreports.com/) – Customizable HTML test reports for multiple languages.
 - [Mochawesome](https://github.com/adamgruber/mochawesome) – Beautiful Mocha test report generator.
 
