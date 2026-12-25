@@ -101,6 +101,7 @@ Test automation improves software quality, accelerates development cycles, and e
 - [Test Automation Learning Path (TAU)](https://testautomationu.applitools.com/)
 - [Awesome Testing](https://github.com/TheJambo/awesome-testing) – Curated resources on software testing.
 - [GoodDeal](https://delta-qa.com/playground/) – Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
+- [CodeKru Tools](https://tools.codekru.com/) – Browser-based courses in Selenium, Playwright and API testing with exercises that run and are checked online; first lessons free.
 
 ## Communities
 
