@@ -98,7 +98,6 @@ Test automation improves software quality, accelerates development cycles, and e
 ## Learning Resources
 
 - [Automation Testing Tutorials by Guru99](https://www.guru99.com/automation-testing.html) — Beginner to advanced test automation tutorials.
-- [Test Automation Learning Path (TAU)](https://testautomationu.applitools.com/) — Free online courses on test automation.
 - [Awesome Testing](https://github.com/TheJambo/awesome-testing) — Curated resources on software testing.
 - [GoodDeal](https://delta-qa.com/playground/) — Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
 
