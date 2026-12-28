@@ -92,7 +92,7 @@ Test automation improves software quality, accelerates development cycles, and e
 ## Test Reporting
 
 - [Allure Report](https://docs.qameta.io/allure/) — Flexible and elegant test reporting tool.
-- [ExtentReports](https://extentreports.com/) — Customizable HTML test reports for multiple languages.
+- [ExtentReports](https://github.com/extent-framework) — Customizable HTML test reports for multiple languages.
 - [Mochawesome](https://github.com/adamgruber/mochawesome) — Beautiful Mocha test report generator.
 
 ## Learning Resources
