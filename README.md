@@ -88,6 +88,7 @@ Test automation improves software quality, accelerates development cycles, and e
 - [Percy](https://percy.io/) — Visual testing and review platform.
 - [Applitools](https://applitools.com/) — AI-powered visual test automation.
 - [Loki](https://loki.js.org/) — Visual regression testing for Storybook.
+- [Delta-QA Vision](https://github.com/delta-qa-com/delta-qa-vision) — Open-source SDKs (Apache-2.0) that send pages from end-to-end tests to the Delta-QA service for visual regression checks; requires a Delta-QA account (free plan available).
 
 ## Test Reporting
 
